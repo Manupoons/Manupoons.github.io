@@ -14,8 +14,8 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #08090d;
-    color: #e7e9ee;
+    background: var(--background);
+    color: var(--text);
     line-height: 1.6;
 }
 
@@ -35,17 +35,17 @@ a {
 ========================================= */
 
 :root {
-    --background: #08090d;
-    --surface: #101218;
-    --surface-light: #171a22;
+    --background: #111714;
+    --surface: #151c18;
+    --surface-light: #1b241f;
 
-    --text: #e7e9ee;
-    --text-muted: #969baa;
+    --text: #e8eee9;
+    --text-muted: #a5b1a9;
 
-    --accent: #8b5cf6;
-    --accent-light: #a78bfa;
+    --accent: #4ade80;
+    --accent-light: #86efac;
 
-    --border: #252832;
+    --border: #2a3830;
 }
 
 
@@ -60,10 +60,10 @@ a {
 
     width: 100%;
 
-    background: rgba(8, 9, 13, 0.85);
+    background: rgba(17, 23, 20, 0.88);
     backdrop-filter: blur(12px);
 
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(74, 222, 128, 0.08);
 
     z-index: 1000;
 }
@@ -135,7 +135,7 @@ nav a:hover {
     background:
         radial-gradient(
             circle at 70% 40%,
-            rgba(139, 92, 246, 0.15),
+            rgba(74, 222, 128, 0.10),
             transparent 35%
         );
 }
@@ -257,10 +257,10 @@ nav a:hover {
 
     overflow: hidden;
 
-    background: #0d0f14;
+    background: #151c18;
 
     box-shadow:
-        0 30px 80px rgba(0, 0, 0, 0.5);
+        0 25px 60px rgba(0, 0, 0, 0.25);
 }
 
 .terminal-header {
@@ -275,7 +275,7 @@ nav a:hover {
 
     border-bottom: 1px solid var(--border);
 
-    background: #13151c;
+    background: #1b241f;
 }
 
 .terminal-header span {
@@ -305,7 +305,7 @@ nav a:hover {
 }
 
 .purple {
-    color: #c084fc;
+    color: #4ade80;
 }
 
 .green {
@@ -313,7 +313,7 @@ nav a:hover {
 }
 
 .cursor {
-    color: var(--accent-light);
+    color: #4ade80;
 }
 
 
@@ -416,7 +416,7 @@ nav a:hover {
 ========================================= */
 
 .projects-section {
-    background: #0b0c11;
+    background: #151c18;
 }
 
 .projects-grid {
@@ -444,7 +444,7 @@ nav a:hover {
 .project-card:hover {
     transform: translateY(-8px);
 
-    border-color: rgba(139, 92, 246, 0.6);
+    border-color: rgba(74, 222, 128, 0.5);
 }
 
 .project-image {
@@ -464,24 +464,24 @@ nav a:hover {
 
     background: linear-gradient(
         135deg,
-        #171324,
-        #101218
+        #1d3025,
+        #151c18
     );
 }
 
 .project-image.game {
     background: linear-gradient(
         135deg,
-        #17142a,
-        #0e111a
+        #203528,
+        #151c18
     );
 }
 
 .project-image.python {
     background: linear-gradient(
         135deg,
-        #13211e,
-        #0e1117
+        #183126,
+        #151c18
     );
 }
 
@@ -627,7 +627,7 @@ nav a:hover {
 ========================================= */
 
 .education-section {
-    background: #0b0c11;
+    background: #151c18;
 }
 
 .education-grid {

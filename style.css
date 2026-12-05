@@ -447,6 +447,33 @@ nav a:hover {
     border-color: rgba(74, 222, 128, 0.5);
 }
 
+.project-card.featured {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.project-card.featured .project-content {
+    align-self: center;
+}
+
+.project-shots {
+    display: grid;
+    gap: 1px;
+
+    background: var(--border);
+}
+
+.project-shots img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
 .project-image {
     height: 200px;
 
@@ -764,7 +791,8 @@ footer .container {
         gap: 50px;
     }
 
-    .projects-grid {
+    .projects-grid,
+    .project-card.featured {
         grid-template-columns: 1fr;
     }
 
